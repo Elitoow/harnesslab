@@ -1,0 +1,4 @@
+# Preserve the exact bytes produced by the synthetic demo exporters.
+examples/generated/*.csv -text whitespace=cr-at-eol
+examples/generated/*.pdf binary
+examples/generated/*.svg -text

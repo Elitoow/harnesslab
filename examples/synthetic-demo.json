@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "title": "SYNTHETIC DEMONSTRATION — NOT FOR VEHICLE USE",
+  "modules": [
+    {
+      "id": "pebble-hub",
+      "label": "Pebble Pattern Hub",
+      "connectors": [
+        {
+          "id": "arch",
+          "label": "Pebble Arch",
+          "pins": [
+            {"number": "A1", "label": "Lantern Feed", "category": "supply", "status": "connected"},
+            {"number": "A2", "label": "Lantern Return", "category": "return", "status": "connected"},
+            {"number": "A3", "label": "Blink Pattern", "category": "signal", "status": "connected"},
+            {"number": "A4", "label": "Spare Pattern", "category": "signal", "status": "open"},
+            {"number": "A5", "label": "Dim Request", "category": "control", "status": "pending"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moth-panel",
+      "label": "Moth Lantern Panel",
+      "connectors": [
+        {
+          "id": "wing",
+          "label": "Amber Wing",
+          "pins": [
+            {"number": "B1", "label": "Lantern Feed", "category": "supply", "status": "connected"},
+            {"number": "B2", "label": "Lantern Return", "category": "return", "status": "connected"},
+            {"number": "B3", "label": "Âmbar Blink", "category": "signal", "status": "connected"},
+            {"number": "B4", "label": "Auxiliary Command", "category": "control", "status": "not_documented"},
+            {"number": "B5", "label": "Empty Position", "category": "control", "status": "absent"}
+          ]
+        }
+      ]
+    }
+  ],
+  "nets": [
+    {
+      "id": "lantern-feed",
+      "label": "Lantern Feed",
+      "category": "supply",
+      "endpoints": [
+        {"module_id": "pebble-hub", "connector_id": "arch", "pin_number": "A1"},
+        {"module_id": "moth-panel", "connector_id": "wing", "pin_number": "B1"}
+      ]
+    },
+    {
+      "id": "lantern-return",
+      "label": "Lantern Return",
+      "category": "return",
+      "endpoints": [
+        {"module_id": "pebble-hub", "connector_id": "arch", "pin_number": "A2"},
+        {"module_id": "moth-panel", "connector_id": "wing", "pin_number": "B2"}
+      ]
+    },
+    {
+      "id": "blink-pattern",
+      "label": "Blink Pattern",
+      "category": "signal",
+      "endpoints": [
+        {"module_id": "pebble-hub", "connector_id": "arch", "pin_number": "A3"},
+        {"module_id": "moth-panel", "connector_id": "wing", "pin_number": "B3"}
+      ]
+    }
+  ]
+}

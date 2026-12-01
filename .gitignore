@@ -1,0 +1,6 @@
+.worktrees/
+.superpowers/sdd/
+.serena/
+.venv/
+__pycache__/
+*.py[cod]

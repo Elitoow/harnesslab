@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0.0000 0.0000 1190.5512 841.8898" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="1190.5511811023623" height="841.8897637795277" fill="#FFFFFF" />
+  <rect x="36" y="103" width="1118.5511811023623" height="1" fill="#CFD8E3" />
+  <rect x="36" y="128.0" width="346" height="159" fill="#F1F5F9" />
+  <rect x="36" y="128.0" width="346" height="41" fill="#DDE6EF" />
+  <rect x="48" y="177.0" width="3" height="10" fill="#9D2F25" />
+  <rect x="48" y="200.0" width="3" height="10" fill="#46576B" />
+  <rect x="48" y="223.0" width="3" height="10" fill="#126689" />
+  <rect x="48" y="246.0" width="3" height="10" fill="#126689" />
+  <rect x="48" y="269.0" width="3" height="10" fill="#6C3B90" />
+  <rect x="808.5511811023623" y="128.0" width="346" height="159" fill="#F1F5F9" />
+  <rect x="808.5511811023623" y="128.0" width="346" height="41" fill="#DDE6EF" />
+  <rect x="820.5511811023623" y="177.0" width="3" height="10" fill="#9D2F25" />
+  <rect x="820.5511811023623" y="200.0" width="3" height="10" fill="#46576B" />
+  <rect x="820.5511811023623" y="223.0" width="3" height="10" fill="#126689" />
+  <rect x="820.5511811023623" y="246.0" width="3" height="10" fill="#6C3B90" />
+  <rect x="820.5511811023623" y="269.0" width="3" height="10" fill="#6C3B90" />
+  <rect x="36.0" y="329.5" width="20" height="2" fill="#9D2F25" />
+  <rect x="408.85039370078744" y="329.5" width="20" height="2" fill="#46576B" />
+  <rect x="781.7007874015749" y="329.5" width="20" height="2" fill="#126689" />
+  <path d="M 376.0000 179.2500 L 488.6378 179.2500 M 814.5512 184.7500 L 488.6378 184.7500 M 488.6378 179.2500 L 488.6378 184.7500" fill="none" stroke="#9D2F25" stroke-width="1.6" />
+  <circle cx="376" cy="179.25" r="1.8333333333333333" fill="#9D2F25" />
+  <circle cx="814.5511811023623" cy="184.75" r="1.8333333333333333" fill="#9D2F25" />
+  <path d="M 376.0000 202.2500 L 595.2756 202.2500 M 814.5512 207.7500 L 595.2756 207.7500 M 595.2756 202.2500 L 595.2756 207.7500" fill="none" stroke="#46576B" stroke-width="1.6" />
+  <circle cx="376" cy="202.25" r="1.8333333333333333" fill="#46576B" />
+  <circle cx="814.5511811023623" cy="207.75" r="1.8333333333333333" fill="#46576B" />
+  <path d="M 376.0000 225.2500 L 701.9134 225.2500 M 814.5512 230.7500 L 701.9134 230.7500 M 701.9134 225.2500 L 701.9134 230.7500" fill="none" stroke="#126689" stroke-width="1.6" />
+  <circle cx="376" cy="225.25" r="1.8333333333333333" fill="#126689" />
+  <circle cx="814.5511811023623" cy="230.75" r="1.8333333333333333" fill="#126689" />
+  <text x="36" y="52" fill="#142334" font-size="24" font-weight="bold">SYNTHETIC DEMONSTRATION — NOT FOR VEHICLE USE</text>
+  <text x="36" y="84" fill="#42546A" font-size="16" font-weight="normal">Harness diagram</text>
+  <text x="48" y="143.0" fill="#42546A" font-size="10" font-weight="normal">Pebble Pattern Hub</text>
+  <text x="48" y="161.0" fill="#142334" font-size="15" font-weight="bold">Pebble Arch</text>
+  <text x="241" y="160.0" fill="#42546A" font-size="9" font-weight="normal">pebble-hub / arch</text>
+  <text x="58" y="185.5" fill="#142334" font-size="11" font-weight="bold">A1</text>
+  <text x="106" y="185.5" fill="#142334" font-size="11" font-weight="normal">Lantern Feed</text>
+  <text x="275" y="185.5" fill="#42546A" font-size="10" font-weight="normal">Connected · N1</text>
+  <text x="58" y="208.5" fill="#142334" font-size="11" font-weight="bold">A2</text>
+  <text x="106" y="208.5" fill="#142334" font-size="11" font-weight="normal">Lantern Return</text>
+  <text x="275" y="208.5" fill="#42546A" font-size="10" font-weight="normal">Connected · N2</text>
+  <text x="58" y="231.5" fill="#142334" font-size="11" font-weight="bold">A3</text>
+  <text x="106" y="231.5" fill="#142334" font-size="11" font-weight="normal">Blink Pattern</text>
+  <text x="275" y="231.5" fill="#42546A" font-size="10" font-weight="normal">Connected · N3</text>
+  <text x="58" y="254.5" fill="#142334" font-size="11" font-weight="bold">A4</text>
+  <text x="106" y="254.5" fill="#142334" font-size="11" font-weight="normal">Spare Pattern</text>
+  <text x="275" y="254.5" fill="#42546A" font-size="10" font-weight="normal">Open</text>
+  <text x="58" y="277.5" fill="#142334" font-size="11" font-weight="bold">A5</text>
+  <text x="106" y="277.5" fill="#142334" font-size="11" font-weight="normal">Dim Request</text>
+  <text x="275" y="277.5" fill="#42546A" font-size="10" font-weight="normal">Pending</text>
+  <text x="820.5511811023623" y="143.0" fill="#42546A" font-size="10" font-weight="normal">Moth Lantern Panel</text>
+  <text x="820.5511811023623" y="161.0" fill="#142334" font-size="15" font-weight="bold">Amber Wing</text>
+  <text x="1013.5511811023623" y="160.0" fill="#42546A" font-size="9" font-weight="normal">moth-panel / wing</text>
+  <text x="830.5511811023623" y="185.5" fill="#142334" font-size="11" font-weight="bold">B1</text>
+  <text x="878.5511811023623" y="185.5" fill="#142334" font-size="11" font-weight="normal">Lantern Feed</text>
+  <text x="1047.5511811023623" y="185.5" fill="#42546A" font-size="10" font-weight="normal">Connected · N1</text>
+  <text x="830.5511811023623" y="208.5" fill="#142334" font-size="11" font-weight="bold">B2</text>
+  <text x="878.5511811023623" y="208.5" fill="#142334" font-size="11" font-weight="normal">Lantern Return</text>
+  <text x="1047.5511811023623" y="208.5" fill="#42546A" font-size="10" font-weight="normal">Connected · N2</text>
+  <text x="830.5511811023623" y="231.5" fill="#142334" font-size="11" font-weight="bold">B3</text>
+  <text x="878.5511811023623" y="231.5" fill="#142334" font-size="11" font-weight="normal">Âmbar Blink</text>
+  <text x="1047.5511811023623" y="231.5" fill="#42546A" font-size="10" font-weight="normal">Connected · N3</text>
+  <text x="830.5511811023623" y="254.5" fill="#142334" font-size="11" font-weight="bold">B4</text>
+  <text x="878.5511811023623" y="254.5" fill="#142334" font-size="11" font-weight="normal">Auxiliary Command</text>
+  <text x="1047.5511811023623" y="254.5" fill="#42546A" font-size="10" font-weight="normal">Not documented</text>
+  <text x="830.5511811023623" y="277.5" fill="#142334" font-size="11" font-weight="bold">B5</text>
+  <text x="878.5511811023623" y="277.5" fill="#142334" font-size="11" font-weight="normal">Empty Position</text>
+  <text x="1047.5511811023623" y="277.5" fill="#42546A" font-size="10" font-weight="normal">Absent</text>
+  <text x="36" y="312" fill="#142334" font-size="13" font-weight="bold">Nets</text>
+  <text x="64.0" y="334" fill="#142334" font-size="11" font-weight="normal">N1   Lantern Feed [lantern-feed]</text>
+  <text x="436.85039370078744" y="334" fill="#142334" font-size="11" font-weight="normal">N2   Lantern Return [lantern-return]</text>
+  <text x="809.7007874015749" y="334" fill="#142334" font-size="11" font-weight="normal">N3   Blink Pattern [blink-pattern]</text>
+  <text x="36" y="805.8897637795277" fill="#42546A" font-size="10" font-weight="normal">Colors are diagram conventions only. Routes join at connector pins and marked junctions.</text>
+</svg>
