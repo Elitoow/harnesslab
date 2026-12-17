@@ -33,3 +33,10 @@ The release audit compared the authorized candidate hash, file inventory, code, 
 ## CI provenance
 
 GitHub Actions is configured for a Windows/Linux × Python 3.12/3.13 matrix with read-only repository contents permission. Actions are pinned to full commit SHAs. The workflow does not deploy Pages or publish artifacts.
+
+## Project History
+
+- **Public release:** repository created 2026-12-01.
+- **Lineage:** Original development dates are not verified; the repository creation date is the only verified date.
+- **Last verified push:** 2026-12-01. Status: experimental.
+- **Development and AI assistance:** Most code was generated with AI coding assistants (including Codex, ChatGPT and Claude) under the owner's direction; some parts were written by the owner. Line-by-line authorship is not claimed. Owner's contribution: requirements, technical direction, domain knowledge, testing, quality evaluation, integration and decisions.

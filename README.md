@@ -34,3 +34,10 @@ Specific categories on a net and its connected pins must match unless the JSON i
 - [Provenance and dependency licenses](docs/PROVENANCE_AND_LICENSE.md)
 
 The source code, project tests, documentation, and synthetic example are released under the [MIT License](LICENSE). The historical PAVI Wiring materials, historical pin identifiers and real vehicle data remain private and are not included. This release is a new implementation inspired by the historical PAVI Wiring project, not a recovery of its complete original generator. Parts of development were assisted by generative AI; the code and generated output were reviewed and tested for this release.
+
+## Project History
+
+- **Public release:** repository created 2026-12-01.
+- **Lineage:** Original development dates are not verified; the repository creation date is the only verified date.
+- **Last verified push:** 2026-12-01. Status: experimental.
+- **Development and AI assistance:** Most code was generated with AI coding assistants (including Codex, ChatGPT and Claude) under the owner's direction; some parts were written by the owner. Line-by-line authorship is not claimed. Owner's contribution: requirements, technical direction, domain knowledge, testing, quality evaluation, integration and decisions.

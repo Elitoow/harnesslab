@@ -34,3 +34,10 @@ As categorias específicas de uma rede e de seus pinos conectados devem ser igua
 - [Proveniência e licenças das dependências](docs/PROVENANCE_AND_LICENSE.md)
 
 O código-fonte, os testes do projeto, a documentação e o exemplo sintético são distribuídos sob a [Licença MIT](LICENSE). Os materiais históricos do PAVI Wiring, identificadores históricos de pinos e dados reais de veículos permanecem privados e não estão incluídos. Esta versão é uma nova implementação inspirada no projeto histórico PAVI Wiring, não a recuperação completa de seu gerador original. Parte do desenvolvimento teve auxílio de IA generativa; o código e os arquivos gerados foram revisados e testados para esta versão.
+
+## Histórico do projeto
+
+- **Publicação:** repositório criado em 2026-12-01.
+- **Linha de origem:** As datas originais de desenvolvimento não foram verificadas; a data de criação do repositório é a única data verificada.
+- **Último push verificado:** 2026-12-01. Estado: experimental.
+- **Desenvolvimento e uso de IA:** A maior parte do código foi gerada com assistentes de IA (incluindo Codex, ChatGPT e Claude) sob a direção do autor; algumas partes foram escritas pelo autor. Não se reivindica autoria linha a linha. Contribuição do autor: requisitos, direção técnica, conhecimento do domínio, testes, avaliação de qualidade, integração e decisões.
